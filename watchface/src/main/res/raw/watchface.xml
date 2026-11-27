@@ -1,6 +1,16 @@
 <WatchFace width="450" height="450" clipShape="CIRCLE">
     <Metadata key="CLOCK_TYPE" value="DIGITAL" />
     <Metadata key="PREVIEW_TIME" value="17:34:20" />
+    <UserConfigurations>
+        <ColorConfiguration id="themeColor" displayName="@string/theme" defaultValue="0">
+            <ColorOption id="0" displayName="@string/theme_champagne" colors="#ffd4af6a #fff5f1e8 #ffb5ae9f #ffc9897a #ff4a3b22" />
+            <ColorOption id="1" displayName="@string/theme_ocean" colors="#ff3b82f6 #ffffffff #ffb4bac4 #ff14b8a6 #ff1e3a8a" />
+            <ColorOption id="2" displayName="@string/theme_graphite" colors="#ffa5d8ff #fff8fafc #ffa9b6c8 #ffe2e8f0 #ff1e3a5f" />
+            <ColorOption id="3" displayName="@string/theme_emerald" colors="#ff34d399 #fff0fdf4 #ffa9b8b3 #ffd4af6a #ff134e3a" />
+            <ColorOption id="4" displayName="@string/theme_rose" colors="#fff4a6b8 #fffff1f2 #ffbfaeb2 #ffd4af6a #ff5c2a38" />
+            <ColorOption id="5" displayName="@string/theme_sunset" colors="#fffb923c #fffff7ed #ffc4bdb8 #fff472b6 #ff7c2d12" />
+        </ColorConfiguration>
+    </UserConfigurations>
     <Scene backgroundColor="#ff000000">
         <Group x="0" y="0" width="450" height="450" name="ambientHide">
             <Variant mode="AMBIENT" target="alpha" value="0" />
@@ -37,81 +47,126 @@
                             <PartImage x="101" y="46" width="40" height="40">
                                 <Image resource="@drawable/wx_clear" />
                             </PartImage>
+                            <PartImage x="101" y="46" width="40" height="40" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_clear_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="clearNHdr">
                             <PartImage x="101" y="46" width="40" height="40">
                                 <Image resource="@drawable/wx_night" />
+                            </PartImage>
+                            <PartImage x="101" y="46" width="40" height="40" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_night_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="partlyDHdr">
                             <PartImage x="101" y="46" width="40" height="40">
                                 <Image resource="@drawable/wx_partly" />
                             </PartImage>
+                            <PartImage x="101" y="46" width="40" height="40" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_partly_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="partlyNHdr">
                             <PartImage x="101" y="46" width="40" height="40">
                                 <Image resource="@drawable/wx_night_cloud" />
+                            </PartImage>
+                            <PartImage x="101" y="46" width="40" height="40" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_night_cloud_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="fogHdr">
                             <PartImage x="101" y="46" width="40" height="40">
                                 <Image resource="@drawable/wx_fog" />
                             </PartImage>
+                            <PartImage x="101" y="46" width="40" height="40" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_fog_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="windyHdr">
                             <PartImage x="101" y="46" width="40" height="40">
                                 <Image resource="@drawable/wx_windy" />
+                            </PartImage>
+                            <PartImage x="101" y="46" width="40" height="40" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_windy_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="lightRainHdr">
                             <PartImage x="101" y="46" width="40" height="40">
                                 <Image resource="@drawable/wx_light_rain" />
                             </PartImage>
+                            <PartImage x="101" y="46" width="40" height="40" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_light_rain_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="rainHdr">
                             <PartImage x="101" y="46" width="40" height="40">
                                 <Image resource="@drawable/wx_rain" />
+                            </PartImage>
+                            <PartImage x="101" y="46" width="40" height="40" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_rain_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="heavyRainHdr">
                             <PartImage x="101" y="46" width="40" height="40">
                                 <Image resource="@drawable/wx_heavy_rain" />
                             </PartImage>
+                            <PartImage x="101" y="46" width="40" height="40" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_heavy_rain_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="sleetHdr">
                             <PartImage x="101" y="46" width="40" height="40">
                                 <Image resource="@drawable/wx_sleet" />
+                            </PartImage>
+                            <PartImage x="101" y="46" width="40" height="40" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_sleet_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="lightSnowHdr">
                             <PartImage x="101" y="46" width="40" height="40">
                                 <Image resource="@drawable/wx_light_snow" />
                             </PartImage>
+                            <PartImage x="101" y="46" width="40" height="40" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_light_snow_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="snowHdr">
                             <PartImage x="101" y="46" width="40" height="40">
                                 <Image resource="@drawable/wx_snow" />
+                            </PartImage>
+                            <PartImage x="101" y="46" width="40" height="40" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_snow_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="heavySnowHdr">
                             <PartImage x="101" y="46" width="40" height="40">
                                 <Image resource="@drawable/wx_heavy_snow" />
                             </PartImage>
+                            <PartImage x="101" y="46" width="40" height="40" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_heavy_snow_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="thunderHdr">
                             <PartImage x="101" y="46" width="40" height="40">
                                 <Image resource="@drawable/wx_thunder" />
+                            </PartImage>
+                            <PartImage x="101" y="46" width="40" height="40" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_thunder_acc" />
                             </PartImage>
                         </Compare>
                         <Default>
                             <PartImage x="101" y="46" width="40" height="40">
                                 <Image resource="@drawable/wx_cloudy" />
                             </PartImage>
+                            <PartImage x="101" y="46" width="40" height="40" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_cloudy_acc" />
+                            </PartImage>
                         </Default>
                     </Condition>
                     <PartText x="145" y="47" width="64" height="38">
                         <Text align="START">
-                            <Font family="SYNC_TO_DEVICE" size="30" weight="BOLD" color="#ffffffff">
+                            <Font family="SYNC_TO_DEVICE" size="30" weight="BOLD" color="[CONFIGURATION.themeColor.1]">
                                 <Template>%d°<Parameter expression="[WEATHER.TEMPERATURE]" /></Template>
                             </Font>
                         </Text>
@@ -119,7 +174,7 @@
                 </Compare>
                 <Default>
                     <PartText x="140" y="58" width="124" height="24">
-                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="16" color="#ff6b7280">--°</Font></Text>
+                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="16" color="#66ffffff">--°</Font></Text>
                     </PartText>
                 </Default>
             </Condition>
@@ -129,10 +184,14 @@
                 <Variant mode="AMBIENT" target="alpha" value="0" />
                 <Image resource="@drawable/ic_pin" />
             </PartImage>
+            <PartImage x="103" y="92" width="12" height="12" tintColor="[CONFIGURATION.themeColor.0]">
+                <Variant mode="AMBIENT" target="alpha" value="0" />
+                <Image resource="@drawable/ic_pin_acc" />
+            </PartImage>
             <PartText x="118" y="89" width="100" height="18">
                 <Variant mode="AMBIENT" target="alpha" value="0" />
                 <Text align="START">
-                    <Font family="SYNC_TO_DEVICE" size="12" color="#ff9ca3af">@string/city</Font>
+                    <Font family="SYNC_TO_DEVICE" size="12" color="[CONFIGURATION.themeColor.2]">@string/city</Font>
                 </Text>
             </PartText>
 
@@ -143,7 +202,7 @@
                 </Expressions>
                 <Compare expression="wxOkRow">
                     <PartText x="34" y="274" width="70" height="18">
-                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="14" weight="BOLD" color="#ff3b82f6">@string/now</Font></Text>
+                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="14" weight="BOLD" color="[CONFIGURATION.themeColor.0]">@string/now</Font></Text>
                     </PartText>
                     <Condition>
                         <Expressions>
@@ -166,85 +225,130 @@
                             <PartImage x="50" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_clear" />
                             </PartImage>
+                            <PartImage x="50" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_clear_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="clearNFc0">
                             <PartImage x="50" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_night" />
+                            </PartImage>
+                            <PartImage x="50" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_night_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="partlyDFc0">
                             <PartImage x="50" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_partly" />
                             </PartImage>
+                            <PartImage x="50" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_partly_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="partlyNFc0">
                             <PartImage x="50" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_night_cloud" />
+                            </PartImage>
+                            <PartImage x="50" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_night_cloud_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="fogFc0">
                             <PartImage x="50" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_fog" />
                             </PartImage>
+                            <PartImage x="50" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_fog_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="windyFc0">
                             <PartImage x="50" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_windy" />
+                            </PartImage>
+                            <PartImage x="50" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_windy_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="lightRainFc0">
                             <PartImage x="50" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_light_rain" />
                             </PartImage>
+                            <PartImage x="50" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_light_rain_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="rainFc0">
                             <PartImage x="50" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_rain" />
+                            </PartImage>
+                            <PartImage x="50" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_rain_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="heavyRainFc0">
                             <PartImage x="50" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_heavy_rain" />
                             </PartImage>
+                            <PartImage x="50" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_heavy_rain_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="sleetFc0">
                             <PartImage x="50" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_sleet" />
+                            </PartImage>
+                            <PartImage x="50" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_sleet_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="lightSnowFc0">
                             <PartImage x="50" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_light_snow" />
                             </PartImage>
+                            <PartImage x="50" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_light_snow_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="snowFc0">
                             <PartImage x="50" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_snow" />
+                            </PartImage>
+                            <PartImage x="50" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_snow_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="heavySnowFc0">
                             <PartImage x="50" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_heavy_snow" />
                             </PartImage>
+                            <PartImage x="50" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_heavy_snow_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="thunderFc0">
                             <PartImage x="50" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_thunder" />
+                            </PartImage>
+                            <PartImage x="50" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_thunder_acc" />
                             </PartImage>
                         </Compare>
                         <Default>
                             <PartImage x="50" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_cloudy" />
                             </PartImage>
+                            <PartImage x="50" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_cloudy_acc" />
+                            </PartImage>
                         </Default>
                     </Condition>
                     <PartText x="34" y="336" width="70" height="22">
-                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="17" weight="BOLD" color="#ffffffff">
+                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="17" weight="BOLD" color="[CONFIGURATION.themeColor.1]">
                             <Template>%d°<Parameter expression="[WEATHER.TEMPERATURE]" /></Template>
                         </Font></Text>
                     </PartText>
                     <PartText x="112" y="274" width="70" height="18">
-                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="14" color="#ff9ca3af">
+                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="14" color="[CONFIGURATION.themeColor.2]">
                             <Template>%d:00<Parameter expression="([HOUR_0_23] + 1) % 24" /></Template>
                         </Font></Text>
                     </PartText>
@@ -269,85 +373,130 @@
                             <PartImage x="128" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_clear" />
                             </PartImage>
+                            <PartImage x="128" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_clear_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="clearNFc1">
                             <PartImage x="128" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_night" />
+                            </PartImage>
+                            <PartImage x="128" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_night_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="partlyDFc1">
                             <PartImage x="128" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_partly" />
                             </PartImage>
+                            <PartImage x="128" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_partly_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="partlyNFc1">
                             <PartImage x="128" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_night_cloud" />
+                            </PartImage>
+                            <PartImage x="128" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_night_cloud_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="fogFc1">
                             <PartImage x="128" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_fog" />
                             </PartImage>
+                            <PartImage x="128" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_fog_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="windyFc1">
                             <PartImage x="128" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_windy" />
+                            </PartImage>
+                            <PartImage x="128" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_windy_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="lightRainFc1">
                             <PartImage x="128" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_light_rain" />
                             </PartImage>
+                            <PartImage x="128" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_light_rain_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="rainFc1">
                             <PartImage x="128" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_rain" />
+                            </PartImage>
+                            <PartImage x="128" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_rain_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="heavyRainFc1">
                             <PartImage x="128" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_heavy_rain" />
                             </PartImage>
+                            <PartImage x="128" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_heavy_rain_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="sleetFc1">
                             <PartImage x="128" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_sleet" />
+                            </PartImage>
+                            <PartImage x="128" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_sleet_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="lightSnowFc1">
                             <PartImage x="128" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_light_snow" />
                             </PartImage>
+                            <PartImage x="128" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_light_snow_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="snowFc1">
                             <PartImage x="128" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_snow" />
+                            </PartImage>
+                            <PartImage x="128" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_snow_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="heavySnowFc1">
                             <PartImage x="128" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_heavy_snow" />
                             </PartImage>
+                            <PartImage x="128" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_heavy_snow_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="thunderFc1">
                             <PartImage x="128" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_thunder" />
+                            </PartImage>
+                            <PartImage x="128" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_thunder_acc" />
                             </PartImage>
                         </Compare>
                         <Default>
                             <PartImage x="128" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_cloudy" />
                             </PartImage>
+                            <PartImage x="128" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_cloudy_acc" />
+                            </PartImage>
                         </Default>
                     </Condition>
                     <PartText x="112" y="336" width="70" height="22">
-                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="17" weight="BOLD" color="#ffffffff">
+                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="17" weight="BOLD" color="[CONFIGURATION.themeColor.1]">
                             <Template>%d°<Parameter expression="[WEATHER.HOURS.1.TEMPERATURE]" /></Template>
                         </Font></Text>
                     </PartText>
                     <PartText x="190" y="274" width="70" height="18">
-                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="14" color="#ff9ca3af">
+                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="14" color="[CONFIGURATION.themeColor.2]">
                             <Template>%d:00<Parameter expression="([HOUR_0_23] + 2) % 24" /></Template>
                         </Font></Text>
                     </PartText>
@@ -372,85 +521,130 @@
                             <PartImage x="206" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_clear" />
                             </PartImage>
+                            <PartImage x="206" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_clear_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="clearNFc2">
                             <PartImage x="206" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_night" />
+                            </PartImage>
+                            <PartImage x="206" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_night_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="partlyDFc2">
                             <PartImage x="206" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_partly" />
                             </PartImage>
+                            <PartImage x="206" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_partly_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="partlyNFc2">
                             <PartImage x="206" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_night_cloud" />
+                            </PartImage>
+                            <PartImage x="206" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_night_cloud_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="fogFc2">
                             <PartImage x="206" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_fog" />
                             </PartImage>
+                            <PartImage x="206" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_fog_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="windyFc2">
                             <PartImage x="206" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_windy" />
+                            </PartImage>
+                            <PartImage x="206" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_windy_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="lightRainFc2">
                             <PartImage x="206" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_light_rain" />
                             </PartImage>
+                            <PartImage x="206" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_light_rain_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="rainFc2">
                             <PartImage x="206" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_rain" />
+                            </PartImage>
+                            <PartImage x="206" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_rain_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="heavyRainFc2">
                             <PartImage x="206" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_heavy_rain" />
                             </PartImage>
+                            <PartImage x="206" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_heavy_rain_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="sleetFc2">
                             <PartImage x="206" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_sleet" />
+                            </PartImage>
+                            <PartImage x="206" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_sleet_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="lightSnowFc2">
                             <PartImage x="206" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_light_snow" />
                             </PartImage>
+                            <PartImage x="206" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_light_snow_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="snowFc2">
                             <PartImage x="206" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_snow" />
+                            </PartImage>
+                            <PartImage x="206" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_snow_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="heavySnowFc2">
                             <PartImage x="206" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_heavy_snow" />
                             </PartImage>
+                            <PartImage x="206" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_heavy_snow_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="thunderFc2">
                             <PartImage x="206" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_thunder" />
+                            </PartImage>
+                            <PartImage x="206" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_thunder_acc" />
                             </PartImage>
                         </Compare>
                         <Default>
                             <PartImage x="206" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_cloudy" />
                             </PartImage>
+                            <PartImage x="206" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_cloudy_acc" />
+                            </PartImage>
                         </Default>
                     </Condition>
                     <PartText x="190" y="336" width="70" height="22">
-                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="17" weight="BOLD" color="#ffffffff">
+                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="17" weight="BOLD" color="[CONFIGURATION.themeColor.1]">
                             <Template>%d°<Parameter expression="[WEATHER.HOURS.2.TEMPERATURE]" /></Template>
                         </Font></Text>
                     </PartText>
                     <PartText x="268" y="274" width="70" height="18">
-                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="14" color="#ff9ca3af">
+                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="14" color="[CONFIGURATION.themeColor.2]">
                             <Template>%d:00<Parameter expression="([HOUR_0_23] + 3) % 24" /></Template>
                         </Font></Text>
                     </PartText>
@@ -475,85 +669,130 @@
                             <PartImage x="284" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_clear" />
                             </PartImage>
+                            <PartImage x="284" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_clear_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="clearNFc3">
                             <PartImage x="284" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_night" />
+                            </PartImage>
+                            <PartImage x="284" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_night_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="partlyDFc3">
                             <PartImage x="284" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_partly" />
                             </PartImage>
+                            <PartImage x="284" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_partly_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="partlyNFc3">
                             <PartImage x="284" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_night_cloud" />
+                            </PartImage>
+                            <PartImage x="284" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_night_cloud_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="fogFc3">
                             <PartImage x="284" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_fog" />
                             </PartImage>
+                            <PartImage x="284" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_fog_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="windyFc3">
                             <PartImage x="284" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_windy" />
+                            </PartImage>
+                            <PartImage x="284" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_windy_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="lightRainFc3">
                             <PartImage x="284" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_light_rain" />
                             </PartImage>
+                            <PartImage x="284" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_light_rain_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="rainFc3">
                             <PartImage x="284" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_rain" />
+                            </PartImage>
+                            <PartImage x="284" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_rain_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="heavyRainFc3">
                             <PartImage x="284" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_heavy_rain" />
                             </PartImage>
+                            <PartImage x="284" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_heavy_rain_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="sleetFc3">
                             <PartImage x="284" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_sleet" />
+                            </PartImage>
+                            <PartImage x="284" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_sleet_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="lightSnowFc3">
                             <PartImage x="284" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_light_snow" />
                             </PartImage>
+                            <PartImage x="284" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_light_snow_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="snowFc3">
                             <PartImage x="284" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_snow" />
+                            </PartImage>
+                            <PartImage x="284" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_snow_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="heavySnowFc3">
                             <PartImage x="284" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_heavy_snow" />
                             </PartImage>
+                            <PartImage x="284" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_heavy_snow_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="thunderFc3">
                             <PartImage x="284" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_thunder" />
+                            </PartImage>
+                            <PartImage x="284" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_thunder_acc" />
                             </PartImage>
                         </Compare>
                         <Default>
                             <PartImage x="284" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_cloudy" />
                             </PartImage>
+                            <PartImage x="284" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_cloudy_acc" />
+                            </PartImage>
                         </Default>
                     </Condition>
                     <PartText x="268" y="336" width="70" height="22">
-                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="17" weight="BOLD" color="#ffffffff">
+                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="17" weight="BOLD" color="[CONFIGURATION.themeColor.1]">
                             <Template>%d°<Parameter expression="[WEATHER.HOURS.3.TEMPERATURE]" /></Template>
                         </Font></Text>
                     </PartText>
                     <PartText x="346" y="274" width="70" height="18">
-                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="14" color="#ff9ca3af">
+                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="14" color="[CONFIGURATION.themeColor.2]">
                             <Template>%d:00<Parameter expression="([HOUR_0_23] + 4) % 24" /></Template>
                         </Font></Text>
                     </PartText>
@@ -578,85 +817,141 @@
                             <PartImage x="362" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_clear" />
                             </PartImage>
+                            <PartImage x="362" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_clear_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="clearNFc4">
                             <PartImage x="362" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_night" />
+                            </PartImage>
+                            <PartImage x="362" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_night_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="partlyDFc4">
                             <PartImage x="362" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_partly" />
                             </PartImage>
+                            <PartImage x="362" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_partly_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="partlyNFc4">
                             <PartImage x="362" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_night_cloud" />
+                            </PartImage>
+                            <PartImage x="362" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_night_cloud_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="fogFc4">
                             <PartImage x="362" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_fog" />
                             </PartImage>
+                            <PartImage x="362" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_fog_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="windyFc4">
                             <PartImage x="362" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_windy" />
+                            </PartImage>
+                            <PartImage x="362" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_windy_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="lightRainFc4">
                             <PartImage x="362" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_light_rain" />
                             </PartImage>
+                            <PartImage x="362" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_light_rain_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="rainFc4">
                             <PartImage x="362" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_rain" />
+                            </PartImage>
+                            <PartImage x="362" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_rain_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="heavyRainFc4">
                             <PartImage x="362" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_heavy_rain" />
                             </PartImage>
+                            <PartImage x="362" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_heavy_rain_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="sleetFc4">
                             <PartImage x="362" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_sleet" />
+                            </PartImage>
+                            <PartImage x="362" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_sleet_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="lightSnowFc4">
                             <PartImage x="362" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_light_snow" />
                             </PartImage>
+                            <PartImage x="362" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_light_snow_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="snowFc4">
                             <PartImage x="362" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_snow" />
+                            </PartImage>
+                            <PartImage x="362" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_snow_acc" />
                             </PartImage>
                         </Compare>
                         <Compare expression="heavySnowFc4">
                             <PartImage x="362" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_heavy_snow" />
                             </PartImage>
+                            <PartImage x="362" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_heavy_snow_acc" />
+                            </PartImage>
                         </Compare>
                         <Compare expression="thunderFc4">
                             <PartImage x="362" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_thunder" />
+                            </PartImage>
+                            <PartImage x="362" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_thunder_acc" />
                             </PartImage>
                         </Compare>
                         <Default>
                             <PartImage x="362" y="294" width="38" height="38">
                                 <Image resource="@drawable/wx_cloudy" />
                             </PartImage>
+                            <PartImage x="362" y="294" width="38" height="38" tintColor="[CONFIGURATION.themeColor.0]">
+                                <Image resource="@drawable/wx_cloudy_acc" />
+                            </PartImage>
                         </Default>
                     </Condition>
                     <PartText x="346" y="336" width="70" height="22">
-                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="17" weight="BOLD" color="#ffffffff">
+                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="17" weight="BOLD" color="[CONFIGURATION.themeColor.1]">
                             <Template>%d°<Parameter expression="[WEATHER.HOURS.4.TEMPERATURE]" /></Template>
                         </Font></Text>
                     </PartText>
                 </Compare>
             </Condition>
+
+            <!-- Week track: subtle background + progress up to now -->
+            <PartDraw x="36" y="235" width="378" height="24">
+                <RoundRectangle x="0" y="0" width="378" height="24" cornerRadiusX="12" cornerRadiusY="12"><Fill color="#14ffffff" /></RoundRectangle>
+            </PartDraw>
+            <PartDraw x="36" y="235" width="378" height="24">
+                <RoundRectangle x="0" y="0" width="0" height="24" cornerRadiusX="12" cornerRadiusY="12">
+                    <Transform target="width" value="(([DAY_OF_WEEK] + 5) % 7) * 54 + ([HOUR_0_23] * 60 + [MINUTE]) * 54 / 1440" />
+                    <Fill color="[CONFIGURATION.themeColor.4]" />
+                </RoundRectangle>
+            </PartDraw>
 
             <!-- Day-of-week strip -->
             <Condition>
@@ -664,18 +959,18 @@
                     <Expression name="isDay2"><![CDATA[[DAY_OF_WEEK] == 2]]></Expression>
                 </Expressions>
                 <Compare expression="isDay2">
-                    <PartDraw x="38" y="232" width="50" height="28">
-                        <RoundRectangle x="1" y="1" width="48" height="26" cornerRadiusX="13" cornerRadiusY="13">
-                            <Stroke color="#ff3b82f6" thickness="2" />
+                    <PartDraw x="38" y="235" width="50" height="24">
+                        <RoundRectangle x="1" y="1" width="48" height="22" cornerRadiusX="11" cornerRadiusY="11">
+                            <Stroke color="[CONFIGURATION.themeColor.0]" thickness="2" />
                         </RoundRectangle>
                     </PartDraw>
-                    <PartText x="36" y="236" width="54" height="20">
-                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" weight="BOLD" color="#ff3b82f6">@string/day2</Font></Text>
+                    <PartText x="36" y="237" width="54" height="20">
+                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" weight="BOLD" color="[CONFIGURATION.themeColor.0]">@string/day2</Font></Text>
                     </PartText>
                 </Compare>
                 <Default>
-                    <PartText x="36" y="236" width="54" height="20">
-                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" color="#fff9fafb">@string/day2</Font></Text>
+                    <PartText x="36" y="237" width="54" height="20">
+                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" color="[CONFIGURATION.themeColor.2]">@string/day2</Font></Text>
                     </PartText>
                 </Default>
             </Condition>
@@ -684,18 +979,18 @@
                     <Expression name="isDay3"><![CDATA[[DAY_OF_WEEK] == 3]]></Expression>
                 </Expressions>
                 <Compare expression="isDay3">
-                    <PartDraw x="92" y="232" width="50" height="28">
-                        <RoundRectangle x="1" y="1" width="48" height="26" cornerRadiusX="13" cornerRadiusY="13">
-                            <Stroke color="#ff3b82f6" thickness="2" />
+                    <PartDraw x="92" y="235" width="50" height="24">
+                        <RoundRectangle x="1" y="1" width="48" height="22" cornerRadiusX="11" cornerRadiusY="11">
+                            <Stroke color="[CONFIGURATION.themeColor.0]" thickness="2" />
                         </RoundRectangle>
                     </PartDraw>
-                    <PartText x="90" y="236" width="54" height="20">
-                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" weight="BOLD" color="#ff3b82f6">@string/day3</Font></Text>
+                    <PartText x="90" y="237" width="54" height="20">
+                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" weight="BOLD" color="[CONFIGURATION.themeColor.0]">@string/day3</Font></Text>
                     </PartText>
                 </Compare>
                 <Default>
-                    <PartText x="90" y="236" width="54" height="20">
-                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" color="#fff9fafb">@string/day3</Font></Text>
+                    <PartText x="90" y="237" width="54" height="20">
+                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" color="[CONFIGURATION.themeColor.2]">@string/day3</Font></Text>
                     </PartText>
                 </Default>
             </Condition>
@@ -704,18 +999,18 @@
                     <Expression name="isDay4"><![CDATA[[DAY_OF_WEEK] == 4]]></Expression>
                 </Expressions>
                 <Compare expression="isDay4">
-                    <PartDraw x="146" y="232" width="50" height="28">
-                        <RoundRectangle x="1" y="1" width="48" height="26" cornerRadiusX="13" cornerRadiusY="13">
-                            <Stroke color="#ff3b82f6" thickness="2" />
+                    <PartDraw x="146" y="235" width="50" height="24">
+                        <RoundRectangle x="1" y="1" width="48" height="22" cornerRadiusX="11" cornerRadiusY="11">
+                            <Stroke color="[CONFIGURATION.themeColor.0]" thickness="2" />
                         </RoundRectangle>
                     </PartDraw>
-                    <PartText x="144" y="236" width="54" height="20">
-                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" weight="BOLD" color="#ff3b82f6">@string/day4</Font></Text>
+                    <PartText x="144" y="237" width="54" height="20">
+                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" weight="BOLD" color="[CONFIGURATION.themeColor.0]">@string/day4</Font></Text>
                     </PartText>
                 </Compare>
                 <Default>
-                    <PartText x="144" y="236" width="54" height="20">
-                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" color="#fff9fafb">@string/day4</Font></Text>
+                    <PartText x="144" y="237" width="54" height="20">
+                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" color="[CONFIGURATION.themeColor.2]">@string/day4</Font></Text>
                     </PartText>
                 </Default>
             </Condition>
@@ -724,18 +1019,18 @@
                     <Expression name="isDay5"><![CDATA[[DAY_OF_WEEK] == 5]]></Expression>
                 </Expressions>
                 <Compare expression="isDay5">
-                    <PartDraw x="200" y="232" width="50" height="28">
-                        <RoundRectangle x="1" y="1" width="48" height="26" cornerRadiusX="13" cornerRadiusY="13">
-                            <Stroke color="#ff3b82f6" thickness="2" />
+                    <PartDraw x="200" y="235" width="50" height="24">
+                        <RoundRectangle x="1" y="1" width="48" height="22" cornerRadiusX="11" cornerRadiusY="11">
+                            <Stroke color="[CONFIGURATION.themeColor.0]" thickness="2" />
                         </RoundRectangle>
                     </PartDraw>
-                    <PartText x="198" y="236" width="54" height="20">
-                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" weight="BOLD" color="#ff3b82f6">@string/day5</Font></Text>
+                    <PartText x="198" y="237" width="54" height="20">
+                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" weight="BOLD" color="[CONFIGURATION.themeColor.0]">@string/day5</Font></Text>
                     </PartText>
                 </Compare>
                 <Default>
-                    <PartText x="198" y="236" width="54" height="20">
-                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" color="#fff9fafb">@string/day5</Font></Text>
+                    <PartText x="198" y="237" width="54" height="20">
+                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" color="[CONFIGURATION.themeColor.2]">@string/day5</Font></Text>
                     </PartText>
                 </Default>
             </Condition>
@@ -744,18 +1039,18 @@
                     <Expression name="isDay6"><![CDATA[[DAY_OF_WEEK] == 6]]></Expression>
                 </Expressions>
                 <Compare expression="isDay6">
-                    <PartDraw x="254" y="232" width="50" height="28">
-                        <RoundRectangle x="1" y="1" width="48" height="26" cornerRadiusX="13" cornerRadiusY="13">
-                            <Stroke color="#ff3b82f6" thickness="2" />
+                    <PartDraw x="254" y="235" width="50" height="24">
+                        <RoundRectangle x="1" y="1" width="48" height="22" cornerRadiusX="11" cornerRadiusY="11">
+                            <Stroke color="[CONFIGURATION.themeColor.0]" thickness="2" />
                         </RoundRectangle>
                     </PartDraw>
-                    <PartText x="252" y="236" width="54" height="20">
-                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" weight="BOLD" color="#ff3b82f6">@string/day6</Font></Text>
+                    <PartText x="252" y="237" width="54" height="20">
+                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" weight="BOLD" color="[CONFIGURATION.themeColor.0]">@string/day6</Font></Text>
                     </PartText>
                 </Compare>
                 <Default>
-                    <PartText x="252" y="236" width="54" height="20">
-                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" color="#fff9fafb">@string/day6</Font></Text>
+                    <PartText x="252" y="237" width="54" height="20">
+                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" color="[CONFIGURATION.themeColor.2]">@string/day6</Font></Text>
                     </PartText>
                 </Default>
             </Condition>
@@ -764,18 +1059,18 @@
                     <Expression name="isDay7"><![CDATA[[DAY_OF_WEEK] == 7]]></Expression>
                 </Expressions>
                 <Compare expression="isDay7">
-                    <PartDraw x="308" y="232" width="50" height="28">
-                        <RoundRectangle x="1" y="1" width="48" height="26" cornerRadiusX="13" cornerRadiusY="13">
-                            <Stroke color="#ff3b82f6" thickness="2" />
+                    <PartDraw x="308" y="235" width="50" height="24">
+                        <RoundRectangle x="1" y="1" width="48" height="22" cornerRadiusX="11" cornerRadiusY="11">
+                            <Stroke color="[CONFIGURATION.themeColor.0]" thickness="2" />
                         </RoundRectangle>
                     </PartDraw>
-                    <PartText x="306" y="236" width="54" height="20">
-                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" weight="BOLD" color="#ff3b82f6">@string/day7</Font></Text>
+                    <PartText x="306" y="237" width="54" height="20">
+                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" weight="BOLD" color="[CONFIGURATION.themeColor.0]">@string/day7</Font></Text>
                     </PartText>
                 </Compare>
                 <Default>
-                    <PartText x="306" y="236" width="54" height="20">
-                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" color="#ff6b7280">@string/day7</Font></Text>
+                    <PartText x="306" y="237" width="54" height="20">
+                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" color="#66ffffff">@string/day7</Font></Text>
                     </PartText>
                 </Default>
             </Condition>
@@ -784,18 +1079,18 @@
                     <Expression name="isDay1"><![CDATA[[DAY_OF_WEEK] == 1]]></Expression>
                 </Expressions>
                 <Compare expression="isDay1">
-                    <PartDraw x="362" y="232" width="50" height="28">
-                        <RoundRectangle x="1" y="1" width="48" height="26" cornerRadiusX="13" cornerRadiusY="13">
-                            <Stroke color="#ff3b82f6" thickness="2" />
+                    <PartDraw x="362" y="235" width="50" height="24">
+                        <RoundRectangle x="1" y="1" width="48" height="22" cornerRadiusX="11" cornerRadiusY="11">
+                            <Stroke color="[CONFIGURATION.themeColor.0]" thickness="2" />
                         </RoundRectangle>
                     </PartDraw>
-                    <PartText x="360" y="236" width="54" height="20">
-                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" weight="BOLD" color="#ff3b82f6">@string/day1</Font></Text>
+                    <PartText x="360" y="237" width="54" height="20">
+                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" weight="BOLD" color="[CONFIGURATION.themeColor.0]">@string/day1</Font></Text>
                     </PartText>
                 </Compare>
                 <Default>
-                    <PartText x="360" y="236" width="54" height="20">
-                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" color="#ff6b7280">@string/day1</Font></Text>
+                    <PartText x="360" y="237" width="54" height="20">
+                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" color="#66ffffff">@string/day1</Font></Text>
                     </PartText>
                 </Default>
             </Condition>
@@ -806,7 +1101,7 @@
             <!-- Watch battery gauge -->
             <PartDraw x="122" y="356" width="64" height="64">
                 <Arc centerX="32" centerY="32" width="56" height="56" startAngle="0" endAngle="360">
-                    <Stroke color="#ff1f2937" thickness="6" />
+                    <Stroke color="#26ffffff" thickness="6" />
                 </Arc>
             </PartDraw>
             <Condition>
@@ -818,7 +1113,7 @@
                     <PartDraw x="122" y="356" width="64" height="64">
                         <Arc centerX="32" centerY="32" width="56" height="56" startAngle="0" endAngle="0">
                             <Transform target="endAngle" value="[BATTERY_PERCENT] * 3.6" />
-                            <Stroke color="#ffef4444" thickness="6" cap="ROUND" />
+                            <Stroke color="#ffd9534f" thickness="6" cap="ROUND" />
                         </Arc>
                     </PartDraw>
                 </Compare>
@@ -826,7 +1121,7 @@
                     <PartDraw x="122" y="356" width="64" height="64">
                         <Arc centerX="32" centerY="32" width="56" height="56" startAngle="0" endAngle="0">
                             <Transform target="endAngle" value="[BATTERY_PERCENT] * 3.6" />
-                            <Stroke color="#ffeab308" thickness="6" cap="ROUND" />
+                            <Stroke color="#ffd9a441" thickness="6" cap="ROUND" />
                         </Arc>
                     </PartDraw>
                 </Compare>
@@ -834,30 +1129,32 @@
                     <PartDraw x="122" y="356" width="64" height="64">
                         <Arc centerX="32" centerY="32" width="56" height="56" startAngle="0" endAngle="0">
                             <Transform target="endAngle" value="[BATTERY_PERCENT] * 3.6" />
-                            <Stroke color="#ff3b82f6" thickness="6" cap="ROUND" />
+                            <Stroke color="[CONFIGURATION.themeColor.0]" thickness="6" cap="ROUND" />
                         </Arc>
                     </PartDraw>
                 </Default>
             </Condition>
             <PartImage x="143" y="364" width="22" height="22"><Image resource="@drawable/ic_watch" /></PartImage>
+            <PartImage x="143" y="364" width="22" height="22" tintColor="[CONFIGURATION.themeColor.0]"><Image resource="@drawable/ic_watch_acc" /></PartImage>
             <PartText x="122" y="385" width="64" height="24">
                 <Text align="CENTER">
-                    <Font family="SYNC_TO_DEVICE" size="18" weight="BOLD" color="#ffffffff">
+                    <Font family="SYNC_TO_DEVICE" size="18" weight="BOLD" color="[CONFIGURATION.themeColor.1]">
                         <Template>%d<Parameter expression="[BATTERY_PERCENT]" /></Template>
                     </Font>
-                    <Font family="SYNC_TO_DEVICE" size="12" weight="BOLD" color="#ffffffff">%</Font>
+                    <Font family="SYNC_TO_DEVICE" size="12" weight="BOLD" color="[CONFIGURATION.themeColor.1]">%</Font>
                 </Text>
             </PartText>
 
             <PartImage x="209" y="354" width="32" height="32"><Image resource="@drawable/ic_shoe" /></PartImage>
+            <PartImage x="209" y="354" width="32" height="32" tintColor="[CONFIGURATION.themeColor.0]"><Image resource="@drawable/ic_shoe_acc" /></PartImage>
             <PartText x="175" y="384" width="100" height="26">
-                <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="22" weight="BOLD" color="#ffffffff">
+                <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="22" weight="BOLD" color="[CONFIGURATION.themeColor.1]">
                     <Template>%d<Parameter expression="[STEP_COUNT]" /></Template>
                 </Font></Text>
             </PartText>
 
             <PartDraw x="195" y="413" width="60" height="4">
-                <RoundRectangle x="0" y="0" width="60" height="4" cornerRadiusX="2" cornerRadiusY="2"><Fill color="#ff1f2937" /></RoundRectangle>
+                <RoundRectangle x="0" y="0" width="60" height="4" cornerRadiusX="2" cornerRadiusY="2"><Fill color="#26ffffff" /></RoundRectangle>
             </PartDraw>
             <Condition>
                 <Expressions>
@@ -866,14 +1163,14 @@
                 </Expressions>
                 <Compare expression="goalDone">
                     <PartDraw x="195" y="413" width="60" height="4">
-                        <RoundRectangle x="0" y="0" width="60" height="4" cornerRadiusX="2" cornerRadiusY="2"><Fill color="#ff3b82f6" /></RoundRectangle>
+                        <RoundRectangle x="0" y="0" width="60" height="4" cornerRadiusX="2" cornerRadiusY="2"><Fill color="[CONFIGURATION.themeColor.0]" /></RoundRectangle>
                     </PartDraw>
                 </Compare>
                 <Compare expression="goalSome">
                     <PartDraw x="195" y="413" width="60" height="4">
                         <RoundRectangle x="0" y="0" width="60" height="4" cornerRadiusX="2" cornerRadiusY="2">
                             <Transform target="width" value="[STEP_COUNT] * 60 / [STEP_GOAL]" />
-                            <Fill color="#ff3b82f6" />
+                            <Fill color="[CONFIGURATION.themeColor.0]" />
                         </RoundRectangle>
                     </PartDraw>
                 </Compare>
@@ -883,17 +1180,20 @@
 
         </Group>
 
-        <!-- Date: one line, three styles, centred as a whole -->
+        <!-- Date: gold weekday, blue day number, gold month and year, centred -->
         <PartText x="25" y="114" width="400" height="22">
             <Variant mode="AMBIENT" target="alpha" value="140" />
             <Text align="CENTER">
-                <Font family="SYNC_TO_DEVICE" size="16" weight="BOLD" color="#ff3b82f6">
+                <Font family="SYNC_TO_DEVICE" size="16" weight="BOLD" color="[CONFIGURATION.themeColor.0]">
                     <Template>%s, <Parameter expression="[DAY_OF_WEEK_F]" /></Template>
                 </Font>
-                <Font family="SYNC_TO_DEVICE" size="16" weight="BOLD" color="#ffffffff">
-                    <Template>%s %s  <Parameter expression="[DAY]" /><Parameter expression="[MONTH_F]" /></Template>
+                <Font family="SYNC_TO_DEVICE" size="16" weight="BOLD" color="[CONFIGURATION.themeColor.1]">
+                    <Template>%d <Parameter expression="[DAY]" /></Template>
                 </Font>
-                <Font family="SYNC_TO_DEVICE" size="16" color="#ff9ca3af">
+                <Font family="SYNC_TO_DEVICE" size="16" weight="BOLD" color="[CONFIGURATION.themeColor.2]">
+                    <Template>%s  <Parameter expression="[MONTH_F]" /></Template>
+                </Font>
+                <Font family="SYNC_TO_DEVICE" size="16" color="[CONFIGURATION.themeColor.2]">
                     <Template>%d<Parameter expression="[YEAR]" /></Template>
                 </Font>
             </Text>
@@ -904,24 +1204,24 @@
             <Variant mode="AMBIENT" target="alpha" value="150" />
             <TimeText format="hh" hourFormat="SYNC_TO_DEVICE" align="END"
                 x="0" y="0" width="183" height="150">
-                <Font family="clockdigits" size="112" color="#ff3b82f6" />
+                <Font family="clockdigits" size="112" color="[CONFIGURATION.themeColor.0]" />
             </TimeText>
             <TimeText format="mm" align="START"
                 x="217" y="0" width="206" height="150">
-                <Font family="clockdigits" size="112" color="#ffffffff" />
+                <Font family="clockdigits" size="112" color="[CONFIGURATION.themeColor.1]" />
             </TimeText>
         </DigitalClock>
         <DigitalClock x="0" y="106" width="450" height="150">
             <Variant mode="AMBIENT" target="alpha" value="0" />
             <TimeText format="ss" align="START"
                 x="382" y="78" width="50" height="40">
-                <Font family="clockdigits" size="30" color="#ff3b82f6" />
+                <Font family="clockdigits" size="30" color="[CONFIGURATION.themeColor.0]" />
             </TimeText>
         </DigitalClock>
         <PartDraw x="190" y="150" width="20" height="60">
             <Variant mode="AMBIENT" target="alpha" value="150" />
-            <Ellipse x="4" y="4" width="12" height="12"><Fill color="#ff3b82f6" /></Ellipse>
-            <Ellipse x="4" y="46" width="12" height="12"><Fill color="#ff3b82f6" /></Ellipse>
+            <Ellipse x="4" y="4" width="12" height="12"><Fill color="[CONFIGURATION.themeColor.0]" /></Ellipse>
+            <Ellipse x="4" y="46" width="12" height="12"><Fill color="[CONFIGURATION.themeColor.0]" /></Ellipse>
         </PartDraw>
 
         <ComplicationSlot slotId="1" x="232" y="46" width="140" height="62"
@@ -931,14 +1231,15 @@
             <BoundingBox x="0" y="0" width="140" height="62" />
             <Complication type="SHORT_TEXT">
                 <PartImage x="0" y="0" width="40" height="40"><Image resource="@drawable/ic_sleep" /></PartImage>
+                <PartImage x="0" y="0" width="40" height="40" tintColor="[CONFIGURATION.themeColor.0]"><Image resource="@drawable/ic_sleep_acc" /></PartImage>
                 <PartText x="44" y="3" width="96" height="32">
-                    <Text align="START"><Font family="clockdigits" size="22" color="#ffffffff">
+                    <Text align="START"><Font family="clockdigits" size="22" color="[CONFIGURATION.themeColor.1]">
                         <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
                     </Font></Text>
                 </PartText>
                 <PartText x="2" y="43" width="120" height="18">
                     <Text align="START">
-                        <Font family="SYNC_TO_DEVICE" size="13" color="#ff9ca3af">@string/sleep</Font>
+                        <Font family="SYNC_TO_DEVICE" size="13" color="[CONFIGURATION.themeColor.2]">@string/sleep</Font>
                     </Text>
                 </PartText>
             </Complication>
@@ -951,7 +1252,7 @@
             <Complication type="RANGED_VALUE">
                 <PartDraw x="0" y="0" width="64" height="64">
                     <Arc centerX="32" centerY="32" width="56" height="56" startAngle="0" endAngle="360">
-                        <Stroke color="#ff1f2937" thickness="6" />
+                        <Stroke color="#26ffffff" thickness="6" />
                     </Arc>
                 </PartDraw>
                 <Condition>
@@ -963,7 +1264,7 @@
                         <PartDraw x="0" y="0" width="64" height="64">
                             <Arc centerX="32" centerY="32" width="56" height="56" startAngle="0" endAngle="0">
                                 <Transform target="endAngle" value="([COMPLICATION.RANGED_VALUE_VALUE] - [COMPLICATION.RANGED_VALUE_MIN]) * 360 / ([COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN])" />
-                                <Stroke color="#ffef4444" thickness="6" cap="ROUND" />
+                                <Stroke color="#ffd9534f" thickness="6" cap="ROUND" />
                             </Arc>
                         </PartDraw>
                     </Compare>
@@ -971,7 +1272,7 @@
                         <PartDraw x="0" y="0" width="64" height="64">
                             <Arc centerX="32" centerY="32" width="56" height="56" startAngle="0" endAngle="0">
                                 <Transform target="endAngle" value="([COMPLICATION.RANGED_VALUE_VALUE] - [COMPLICATION.RANGED_VALUE_MIN]) * 360 / ([COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN])" />
-                                <Stroke color="#ffeab308" thickness="6" cap="ROUND" />
+                                <Stroke color="#ffd9a441" thickness="6" cap="ROUND" />
                             </Arc>
                         </PartDraw>
                     </Compare>
@@ -979,28 +1280,29 @@
                         <PartDraw x="0" y="0" width="64" height="64">
                             <Arc centerX="32" centerY="32" width="56" height="56" startAngle="0" endAngle="0">
                                 <Transform target="endAngle" value="([COMPLICATION.RANGED_VALUE_VALUE] - [COMPLICATION.RANGED_VALUE_MIN]) * 360 / ([COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN])" />
-                                <Stroke color="#ff14b8a6" thickness="6" cap="ROUND" />
+                                <Stroke color="[CONFIGURATION.themeColor.3]" thickness="6" cap="ROUND" />
                             </Arc>
                         </PartDraw>
                     </Default>
                 </Condition>
                 <PartImage x="21" y="8" width="22" height="22"><Image resource="@drawable/ic_phone" /></PartImage>
+                <PartImage x="21" y="8" width="22" height="22" tintColor="[CONFIGURATION.themeColor.0]"><Image resource="@drawable/ic_phone_acc" /></PartImage>
                 <Condition>
                     <Expressions>
                         <Expression name="pbNone"><![CDATA[[COMPLICATION.RANGED_VALUE_VALUE] <= [COMPLICATION.RANGED_VALUE_MIN]]]></Expression>
                     </Expressions>
                     <Compare expression="pbNone">
                         <PartText x="0" y="29" width="64" height="24">
-                            <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="18" weight="BOLD" color="#ff6b7280">--</Font></Text>
+                            <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="18" weight="BOLD" color="#66ffffff">--</Font></Text>
                         </PartText>
                     </Compare>
                     <Default>
                         <PartText x="0" y="29" width="64" height="24">
                     <Text align="CENTER">
-                        <Font family="SYNC_TO_DEVICE" size="18" weight="BOLD" color="#ffffffff">
+                        <Font family="SYNC_TO_DEVICE" size="18" weight="BOLD" color="[CONFIGURATION.themeColor.1]">
                             <Template>%d<Parameter expression="([COMPLICATION.RANGED_VALUE_VALUE] - [COMPLICATION.RANGED_VALUE_MIN]) * 100 / ([COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN])" /></Template>
                         </Font>
-                        <Font family="SYNC_TO_DEVICE" size="12" weight="BOLD" color="#ffffffff">%</Font>
+                        <Font family="SYNC_TO_DEVICE" size="12" weight="BOLD" color="[CONFIGURATION.themeColor.1]">%</Font>
                     </Text>
                 </PartText>
                     </Default>
@@ -1008,8 +1310,9 @@
             </Complication>
             <Complication type="SHORT_TEXT">
                 <PartImage x="21" y="8" width="22" height="22"><Image resource="@drawable/ic_phone" /></PartImage>
+                <PartImage x="21" y="8" width="22" height="22" tintColor="[CONFIGURATION.themeColor.0]"><Image resource="@drawable/ic_phone_acc" /></PartImage>
                 <PartText x="0" y="29" width="64" height="24">
-                    <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="17" weight="BOLD" color="#ffffffff">
+                    <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="17" weight="BOLD" color="[CONFIGURATION.themeColor.1]">
                         <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
                     </Font></Text>
                 </PartText>
@@ -1019,9 +1322,9 @@
         <Group x="0" y="0" width="450" height="450" pivotX="0.5" pivotY="0.5" angle="0" name="secondsTick">
             <Variant mode="AMBIENT" target="alpha" value="0" />
             <Transform target="angle" value="[SECOND] * 6" />
-            <PartDraw x="220" y="2" width="10" height="21">
-                <RoundRectangle x="0" y="0" width="10" height="21"
-                    cornerRadiusX="5" cornerRadiusY="5"><Fill color="#fffacc15" /></RoundRectangle>
+            <PartDraw x="221" y="2" width="8" height="12">
+                <RoundRectangle x="0" y="0" width="8" height="12"
+                    cornerRadiusX="4" cornerRadiusY="4"><Fill color="[CONFIGURATION.themeColor.0]" /></RoundRectangle>
             </PartDraw>
         </Group>
     </Scene>

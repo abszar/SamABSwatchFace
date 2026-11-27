@@ -9,5 +9,12 @@
     <string name="day7">SAT</string>
     <string name="now">NOW</string>
     <string name="city">Chateau-Thierry</string>
-    <string name="sleep">Sleep</string>
+    <string name="sleep">Sleep time</string>
+    <string name="theme">Colour</string>
+    <string name="theme_champagne">Champagne</string>
+    <string name="theme_ocean">Ocean blue</string>
+    <string name="theme_graphite">Graphite ice</string>
+    <string name="theme_emerald">Emerald</string>
+    <string name="theme_rose">Rose</string>
+    <string name="theme_sunset">Sunset</string>
 </resources>

@@ -8,5 +8,12 @@
     <string name="day7">SAM</string>
     <string name="now">MTN</string>
     <string name="city">Chateau-Thierry</string>
-    <string name="sleep">Sommeil</string>
+    <string name="sleep">Temps de sommeil</string>
+    <string name="theme">Couleur</string>
+    <string name="theme_champagne">Champagne</string>
+    <string name="theme_ocean">Bleu océan</string>
+    <string name="theme_graphite">Graphite glacé</string>
+    <string name="theme_emerald">Émeraude</string>
+    <string name="theme_rose">Rose</string>
+    <string name="theme_sunset">Coucher de soleil</string>
 </resources>
