@@ -34,84 +34,84 @@
                         <Expression name="thunderHdr"><![CDATA[[WEATHER.CONDITION] == 9]]></Expression>
                         </Expressions>
                         <Compare expression="clearDHdr">
-                            <PartImage x="112" y="46" width="46" height="46">
+                            <PartImage x="101" y="46" width="40" height="40">
                                 <Image resource="@drawable/wx_clear" />
                             </PartImage>
                         </Compare>
                         <Compare expression="clearNHdr">
-                            <PartImage x="112" y="46" width="46" height="46">
+                            <PartImage x="101" y="46" width="40" height="40">
                                 <Image resource="@drawable/wx_night" />
                             </PartImage>
                         </Compare>
                         <Compare expression="partlyDHdr">
-                            <PartImage x="112" y="46" width="46" height="46">
+                            <PartImage x="101" y="46" width="40" height="40">
                                 <Image resource="@drawable/wx_partly" />
                             </PartImage>
                         </Compare>
                         <Compare expression="partlyNHdr">
-                            <PartImage x="112" y="46" width="46" height="46">
+                            <PartImage x="101" y="46" width="40" height="40">
                                 <Image resource="@drawable/wx_night_cloud" />
                             </PartImage>
                         </Compare>
                         <Compare expression="fogHdr">
-                            <PartImage x="112" y="46" width="46" height="46">
+                            <PartImage x="101" y="46" width="40" height="40">
                                 <Image resource="@drawable/wx_fog" />
                             </PartImage>
                         </Compare>
                         <Compare expression="windyHdr">
-                            <PartImage x="112" y="46" width="46" height="46">
+                            <PartImage x="101" y="46" width="40" height="40">
                                 <Image resource="@drawable/wx_windy" />
                             </PartImage>
                         </Compare>
                         <Compare expression="lightRainHdr">
-                            <PartImage x="112" y="46" width="46" height="46">
+                            <PartImage x="101" y="46" width="40" height="40">
                                 <Image resource="@drawable/wx_light_rain" />
                             </PartImage>
                         </Compare>
                         <Compare expression="rainHdr">
-                            <PartImage x="112" y="46" width="46" height="46">
+                            <PartImage x="101" y="46" width="40" height="40">
                                 <Image resource="@drawable/wx_rain" />
                             </PartImage>
                         </Compare>
                         <Compare expression="heavyRainHdr">
-                            <PartImage x="112" y="46" width="46" height="46">
+                            <PartImage x="101" y="46" width="40" height="40">
                                 <Image resource="@drawable/wx_heavy_rain" />
                             </PartImage>
                         </Compare>
                         <Compare expression="sleetHdr">
-                            <PartImage x="112" y="46" width="46" height="46">
+                            <PartImage x="101" y="46" width="40" height="40">
                                 <Image resource="@drawable/wx_sleet" />
                             </PartImage>
                         </Compare>
                         <Compare expression="lightSnowHdr">
-                            <PartImage x="112" y="46" width="46" height="46">
+                            <PartImage x="101" y="46" width="40" height="40">
                                 <Image resource="@drawable/wx_light_snow" />
                             </PartImage>
                         </Compare>
                         <Compare expression="snowHdr">
-                            <PartImage x="112" y="46" width="46" height="46">
+                            <PartImage x="101" y="46" width="40" height="40">
                                 <Image resource="@drawable/wx_snow" />
                             </PartImage>
                         </Compare>
                         <Compare expression="heavySnowHdr">
-                            <PartImage x="112" y="46" width="46" height="46">
+                            <PartImage x="101" y="46" width="40" height="40">
                                 <Image resource="@drawable/wx_heavy_snow" />
                             </PartImage>
                         </Compare>
                         <Compare expression="thunderHdr">
-                            <PartImage x="112" y="46" width="46" height="46">
+                            <PartImage x="101" y="46" width="40" height="40">
                                 <Image resource="@drawable/wx_thunder" />
                             </PartImage>
                         </Compare>
                         <Default>
-                            <PartImage x="112" y="46" width="46" height="46">
+                            <PartImage x="101" y="46" width="40" height="40">
                                 <Image resource="@drawable/wx_cloudy" />
                             </PartImage>
                         </Default>
                     </Condition>
-                    <PartText x="162" y="54" width="72" height="44">
+                    <PartText x="145" y="47" width="64" height="38">
                         <Text align="START">
-                            <Font family="SYNC_TO_DEVICE" size="36" weight="BOLD" color="#ffffffff">
+                            <Font family="SYNC_TO_DEVICE" size="30" weight="BOLD" color="#ffffffff">
                                 <Template>%d°<Parameter expression="[WEATHER.TEMPERATURE]" /></Template>
                             </Font>
                         </Text>
@@ -125,14 +125,14 @@
             </Condition>
 
             <!-- City (static: Watch Face Format exposes no location source) -->
-            <PartImage x="114" y="96" width="14" height="14">
+            <PartImage x="103" y="92" width="12" height="12">
                 <Variant mode="AMBIENT" target="alpha" value="0" />
                 <Image resource="@drawable/ic_pin" />
             </PartImage>
-            <PartText x="132" y="95" width="88" height="16">
+            <PartText x="118" y="89" width="100" height="18">
                 <Variant mode="AMBIENT" target="alpha" value="0" />
                 <Text align="START">
-                    <Font family="SYNC_TO_DEVICE" size="12" color="#ffffffff">@string/city</Font>
+                    <Font family="SYNC_TO_DEVICE" size="12" color="#ff9ca3af">@string/city</Font>
                 </Text>
             </PartText>
 
@@ -244,7 +244,7 @@
                         </Font></Text>
                     </PartText>
                     <PartText x="112" y="274" width="70" height="18">
-                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="14" color="#ff3b82f6">
+                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="14" color="#ff9ca3af">
                             <Template>%d:00<Parameter expression="([HOUR_0_23] + 1) % 24" /></Template>
                         </Font></Text>
                     </PartText>
@@ -347,7 +347,7 @@
                         </Font></Text>
                     </PartText>
                     <PartText x="190" y="274" width="70" height="18">
-                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="14" color="#ff3b82f6">
+                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="14" color="#ff9ca3af">
                             <Template>%d:00<Parameter expression="([HOUR_0_23] + 2) % 24" /></Template>
                         </Font></Text>
                     </PartText>
@@ -450,7 +450,7 @@
                         </Font></Text>
                     </PartText>
                     <PartText x="268" y="274" width="70" height="18">
-                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="14" color="#ff3b82f6">
+                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="14" color="#ff9ca3af">
                             <Template>%d:00<Parameter expression="([HOUR_0_23] + 3) % 24" /></Template>
                         </Font></Text>
                     </PartText>
@@ -553,7 +553,7 @@
                         </Font></Text>
                     </PartText>
                     <PartText x="346" y="274" width="70" height="18">
-                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="14" color="#ff3b82f6">
+                        <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="14" color="#ff9ca3af">
                             <Template>%d:00<Parameter expression="([HOUR_0_23] + 4) % 24" /></Template>
                         </Font></Text>
                     </PartText>
@@ -669,7 +669,6 @@
                             <Stroke color="#ff3b82f6" thickness="2" />
                         </RoundRectangle>
                     </PartDraw>
-                    <PartImage x="55" y="260" width="16" height="8"><Image resource="@drawable/tri_down" /></PartImage>
                     <PartText x="36" y="236" width="54" height="20">
                         <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" weight="BOLD" color="#ff3b82f6">@string/day2</Font></Text>
                     </PartText>
@@ -690,7 +689,6 @@
                             <Stroke color="#ff3b82f6" thickness="2" />
                         </RoundRectangle>
                     </PartDraw>
-                    <PartImage x="109" y="260" width="16" height="8"><Image resource="@drawable/tri_down" /></PartImage>
                     <PartText x="90" y="236" width="54" height="20">
                         <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" weight="BOLD" color="#ff3b82f6">@string/day3</Font></Text>
                     </PartText>
@@ -711,7 +709,6 @@
                             <Stroke color="#ff3b82f6" thickness="2" />
                         </RoundRectangle>
                     </PartDraw>
-                    <PartImage x="163" y="260" width="16" height="8"><Image resource="@drawable/tri_down" /></PartImage>
                     <PartText x="144" y="236" width="54" height="20">
                         <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" weight="BOLD" color="#ff3b82f6">@string/day4</Font></Text>
                     </PartText>
@@ -732,7 +729,6 @@
                             <Stroke color="#ff3b82f6" thickness="2" />
                         </RoundRectangle>
                     </PartDraw>
-                    <PartImage x="217" y="260" width="16" height="8"><Image resource="@drawable/tri_down" /></PartImage>
                     <PartText x="198" y="236" width="54" height="20">
                         <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" weight="BOLD" color="#ff3b82f6">@string/day5</Font></Text>
                     </PartText>
@@ -753,7 +749,6 @@
                             <Stroke color="#ff3b82f6" thickness="2" />
                         </RoundRectangle>
                     </PartDraw>
-                    <PartImage x="271" y="260" width="16" height="8"><Image resource="@drawable/tri_down" /></PartImage>
                     <PartText x="252" y="236" width="54" height="20">
                         <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" weight="BOLD" color="#ff3b82f6">@string/day6</Font></Text>
                     </PartText>
@@ -774,7 +769,6 @@
                             <Stroke color="#ff3b82f6" thickness="2" />
                         </RoundRectangle>
                     </PartDraw>
-                    <PartImage x="325" y="260" width="16" height="8"><Image resource="@drawable/tri_down" /></PartImage>
                     <PartText x="306" y="236" width="54" height="20">
                         <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" weight="BOLD" color="#ff3b82f6">@string/day7</Font></Text>
                     </PartText>
@@ -795,7 +789,6 @@
                             <Stroke color="#ff3b82f6" thickness="2" />
                         </RoundRectangle>
                     </PartDraw>
-                    <PartImage x="379" y="260" width="16" height="8"><Image resource="@drawable/tri_down" /></PartImage>
                     <PartText x="360" y="236" width="54" height="20">
                         <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="15" weight="BOLD" color="#ff3b82f6">@string/day1</Font></Text>
                     </PartText>
@@ -811,8 +804,8 @@
 
 
             <!-- Watch battery gauge -->
-            <PartDraw x="119" y="365" width="70" height="70">
-                <Arc centerX="35" centerY="35" width="62" height="62" startAngle="0" endAngle="360">
+            <PartDraw x="122" y="356" width="64" height="64">
+                <Arc centerX="32" centerY="32" width="56" height="56" startAngle="0" endAngle="360">
                     <Stroke color="#ff1f2937" thickness="6" />
                 </Arc>
             </PartDraw>
@@ -822,46 +815,69 @@
                     <Expression name="wbMid"><![CDATA[[BATTERY_PERCENT] > 20 && [BATTERY_PERCENT] <= 50]]></Expression>
                 </Expressions>
                 <Compare expression="wbLow">
-                    <PartDraw x="119" y="365" width="70" height="70">
-                        <Arc centerX="35" centerY="35" width="62" height="62" startAngle="0" endAngle="0">
+                    <PartDraw x="122" y="356" width="64" height="64">
+                        <Arc centerX="32" centerY="32" width="56" height="56" startAngle="0" endAngle="0">
                             <Transform target="endAngle" value="[BATTERY_PERCENT] * 3.6" />
                             <Stroke color="#ffef4444" thickness="6" cap="ROUND" />
                         </Arc>
                     </PartDraw>
                 </Compare>
                 <Compare expression="wbMid">
-                    <PartDraw x="119" y="365" width="70" height="70">
-                        <Arc centerX="35" centerY="35" width="62" height="62" startAngle="0" endAngle="0">
+                    <PartDraw x="122" y="356" width="64" height="64">
+                        <Arc centerX="32" centerY="32" width="56" height="56" startAngle="0" endAngle="0">
                             <Transform target="endAngle" value="[BATTERY_PERCENT] * 3.6" />
                             <Stroke color="#ffeab308" thickness="6" cap="ROUND" />
                         </Arc>
                     </PartDraw>
                 </Compare>
                 <Default>
-                    <PartDraw x="119" y="365" width="70" height="70">
-                        <Arc centerX="35" centerY="35" width="62" height="62" startAngle="0" endAngle="0">
+                    <PartDraw x="122" y="356" width="64" height="64">
+                        <Arc centerX="32" centerY="32" width="56" height="56" startAngle="0" endAngle="0">
                             <Transform target="endAngle" value="[BATTERY_PERCENT] * 3.6" />
                             <Stroke color="#ff3b82f6" thickness="6" cap="ROUND" />
                         </Arc>
                     </PartDraw>
                 </Default>
             </Condition>
-            <PartImage x="144" y="376" width="21" height="21"><Image resource="@drawable/ic_watch" /></PartImage>
-            <PartText x="119" y="398" width="70" height="26">
+            <PartImage x="143" y="364" width="22" height="22"><Image resource="@drawable/ic_watch" /></PartImage>
+            <PartText x="122" y="385" width="64" height="24">
                 <Text align="CENTER">
-                    <Font family="SYNC_TO_DEVICE" size="20" weight="BOLD" color="#ffffffff">
+                    <Font family="SYNC_TO_DEVICE" size="18" weight="BOLD" color="#ffffffff">
                         <Template>%d<Parameter expression="[BATTERY_PERCENT]" /></Template>
                     </Font>
                     <Font family="SYNC_TO_DEVICE" size="12" weight="BOLD" color="#ffffffff">%</Font>
                 </Text>
             </PartText>
 
-            <PartImage x="209" y="368" width="32" height="32"><Image resource="@drawable/ic_shoe" /></PartImage>
-            <PartText x="175" y="400" width="100" height="26">
+            <PartImage x="209" y="354" width="32" height="32"><Image resource="@drawable/ic_shoe" /></PartImage>
+            <PartText x="175" y="384" width="100" height="26">
                 <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="22" weight="BOLD" color="#ffffffff">
                     <Template>%d<Parameter expression="[STEP_COUNT]" /></Template>
                 </Font></Text>
             </PartText>
+
+            <PartDraw x="195" y="413" width="60" height="4">
+                <RoundRectangle x="0" y="0" width="60" height="4" cornerRadiusX="2" cornerRadiusY="2"><Fill color="#ff1f2937" /></RoundRectangle>
+            </PartDraw>
+            <Condition>
+                <Expressions>
+                    <Expression name="goalDone"><![CDATA[[STEP_COUNT] >= [STEP_GOAL]]]></Expression>
+                    <Expression name="goalSome"><![CDATA[[STEP_COUNT] > 0 && [STEP_GOAL] > 0]]></Expression>
+                </Expressions>
+                <Compare expression="goalDone">
+                    <PartDraw x="195" y="413" width="60" height="4">
+                        <RoundRectangle x="0" y="0" width="60" height="4" cornerRadiusX="2" cornerRadiusY="2"><Fill color="#ff3b82f6" /></RoundRectangle>
+                    </PartDraw>
+                </Compare>
+                <Compare expression="goalSome">
+                    <PartDraw x="195" y="413" width="60" height="4">
+                        <RoundRectangle x="0" y="0" width="60" height="4" cornerRadiusX="2" cornerRadiusY="2">
+                            <Transform target="width" value="[STEP_COUNT] * 60 / [STEP_GOAL]" />
+                            <Fill color="#ff3b82f6" />
+                        </RoundRectangle>
+                    </PartDraw>
+                </Compare>
+            </Condition>
 
             <!-- Phone battery slot -->
 
@@ -898,7 +914,7 @@
         <DigitalClock x="0" y="106" width="450" height="150">
             <Variant mode="AMBIENT" target="alpha" value="0" />
             <TimeText format="ss" align="START"
-                x="381" y="84" width="50" height="40">
+                x="382" y="78" width="50" height="40">
                 <Font family="clockdigits" size="30" color="#ff3b82f6" />
             </TimeText>
         </DigitalClock>
@@ -908,79 +924,91 @@
             <Ellipse x="4" y="46" width="12" height="12"><Fill color="#ff3b82f6" /></Ellipse>
         </PartDraw>
 
-        <ComplicationSlot slotId="1" x="228" y="46" width="142" height="66"
+        <ComplicationSlot slotId="1" x="232" y="46" width="140" height="62"
             supportedTypes="SHORT_TEXT" displayName="Sleep">
             <Variant mode="AMBIENT" target="alpha" value="0" />
-            <DefaultProviderPolicy defaultSystemProvider="WATCH_BATTERY" defaultSystemProviderType="SHORT_TEXT" />
-            <BoundingBox x="0" y="0" width="142" height="66" />
+            <DefaultProviderPolicy defaultSystemProvider="EMPTY" defaultSystemProviderType="SHORT_TEXT" />
+            <BoundingBox x="0" y="0" width="140" height="62" />
             <Complication type="SHORT_TEXT">
-                <PartImage x="0" y="6" width="44" height="44"><Image resource="@drawable/ic_sleep" /></PartImage>
-                <PartText x="48" y="19" width="94" height="30">
-                    <Text align="START"><Font family="clockdigits" size="23" color="#ffffffff">
+                <PartImage x="0" y="0" width="40" height="40"><Image resource="@drawable/ic_sleep" /></PartImage>
+                <PartText x="44" y="3" width="96" height="32">
+                    <Text align="START"><Font family="clockdigits" size="22" color="#ffffffff">
                         <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
                     </Font></Text>
                 </PartText>
-                <PartText x="0" y="46" width="130" height="22">
-                    <Text align="CENTER">
-                        <Font family="SYNC_TO_DEVICE" size="18" color="#ff3b82f6">@string/sleep</Font>
+                <PartText x="2" y="43" width="120" height="18">
+                    <Text align="START">
+                        <Font family="SYNC_TO_DEVICE" size="13" color="#ff9ca3af">@string/sleep</Font>
                     </Text>
                 </PartText>
             </Complication>
         </ComplicationSlot>
-        <ComplicationSlot slotId="4" x="261" y="365" width="70" height="70"
+        <ComplicationSlot slotId="4" x="264" y="356" width="64" height="64"
             supportedTypes="RANGED_VALUE SHORT_TEXT" displayName="Phone battery">
             <Variant mode="AMBIENT" target="alpha" value="0" />
             <DefaultProviderPolicy defaultSystemProvider="WATCH_BATTERY" defaultSystemProviderType="RANGED_VALUE" />
-            <BoundingOval x="0" y="0" width="70" height="70" />
+            <BoundingOval x="0" y="0" width="64" height="64" />
             <Complication type="RANGED_VALUE">
-                <PartDraw x="0" y="0" width="70" height="70">
-                    <Arc centerX="35" centerY="35" width="62" height="62" startAngle="0" endAngle="360">
+                <PartDraw x="0" y="0" width="64" height="64">
+                    <Arc centerX="32" centerY="32" width="56" height="56" startAngle="0" endAngle="360">
                         <Stroke color="#ff1f2937" thickness="6" />
                     </Arc>
                 </PartDraw>
                 <Condition>
                     <Expressions>
-                        <Expression name="pbLow"><![CDATA[([COMPLICATION.RANGED_VALUE_VALUE] - [COMPLICATION.RANGED_VALUE_MIN]) / ([COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN]) <= 0.2]]></Expression>
-                        <Expression name="pbMid"><![CDATA[([COMPLICATION.RANGED_VALUE_VALUE] - [COMPLICATION.RANGED_VALUE_MIN]) / ([COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN]) > 0.2 && ([COMPLICATION.RANGED_VALUE_VALUE] - [COMPLICATION.RANGED_VALUE_MIN]) / ([COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN]) <= 0.5]]></Expression>
+                        <Expression name="pbLow"><![CDATA[([COMPLICATION.RANGED_VALUE_VALUE] - [COMPLICATION.RANGED_VALUE_MIN]) * 100 / ([COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN]) <= 20]]></Expression>
+                        <Expression name="pbMid"><![CDATA[([COMPLICATION.RANGED_VALUE_VALUE] - [COMPLICATION.RANGED_VALUE_MIN]) * 100 / ([COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN]) > 20 && ([COMPLICATION.RANGED_VALUE_VALUE] - [COMPLICATION.RANGED_VALUE_MIN]) * 100 / ([COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN]) <= 50]]></Expression>
                     </Expressions>
                     <Compare expression="pbLow">
-                        <PartDraw x="0" y="0" width="70" height="70">
-                            <Arc centerX="35" centerY="35" width="62" height="62" startAngle="0" endAngle="0">
-                                <Transform target="endAngle" value="([COMPLICATION.RANGED_VALUE_VALUE] - [COMPLICATION.RANGED_VALUE_MIN]) / ([COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN]) * 360" />
+                        <PartDraw x="0" y="0" width="64" height="64">
+                            <Arc centerX="32" centerY="32" width="56" height="56" startAngle="0" endAngle="0">
+                                <Transform target="endAngle" value="([COMPLICATION.RANGED_VALUE_VALUE] - [COMPLICATION.RANGED_VALUE_MIN]) * 360 / ([COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN])" />
                                 <Stroke color="#ffef4444" thickness="6" cap="ROUND" />
                             </Arc>
                         </PartDraw>
                     </Compare>
                     <Compare expression="pbMid">
-                        <PartDraw x="0" y="0" width="70" height="70">
-                            <Arc centerX="35" centerY="35" width="62" height="62" startAngle="0" endAngle="0">
-                                <Transform target="endAngle" value="([COMPLICATION.RANGED_VALUE_VALUE] - [COMPLICATION.RANGED_VALUE_MIN]) / ([COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN]) * 360" />
+                        <PartDraw x="0" y="0" width="64" height="64">
+                            <Arc centerX="32" centerY="32" width="56" height="56" startAngle="0" endAngle="0">
+                                <Transform target="endAngle" value="([COMPLICATION.RANGED_VALUE_VALUE] - [COMPLICATION.RANGED_VALUE_MIN]) * 360 / ([COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN])" />
                                 <Stroke color="#ffeab308" thickness="6" cap="ROUND" />
                             </Arc>
                         </PartDraw>
                     </Compare>
                     <Default>
-                        <PartDraw x="0" y="0" width="70" height="70">
-                            <Arc centerX="35" centerY="35" width="62" height="62" startAngle="0" endAngle="0">
-                                <Transform target="endAngle" value="([COMPLICATION.RANGED_VALUE_VALUE] - [COMPLICATION.RANGED_VALUE_MIN]) / ([COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN]) * 360" />
-                                <Stroke color="#ff3b82f6" thickness="6" cap="ROUND" />
+                        <PartDraw x="0" y="0" width="64" height="64">
+                            <Arc centerX="32" centerY="32" width="56" height="56" startAngle="0" endAngle="0">
+                                <Transform target="endAngle" value="([COMPLICATION.RANGED_VALUE_VALUE] - [COMPLICATION.RANGED_VALUE_MIN]) * 360 / ([COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN])" />
+                                <Stroke color="#ff14b8a6" thickness="6" cap="ROUND" />
                             </Arc>
                         </PartDraw>
                     </Default>
                 </Condition>
-                <PartImage x="25" y="11" width="21" height="21"><Image resource="@drawable/ic_phone" /></PartImage>
-                <PartText x="0" y="33" width="70" height="26">
+                <PartImage x="21" y="8" width="22" height="22"><Image resource="@drawable/ic_phone" /></PartImage>
+                <Condition>
+                    <Expressions>
+                        <Expression name="pbNone"><![CDATA[[COMPLICATION.RANGED_VALUE_VALUE] <= [COMPLICATION.RANGED_VALUE_MIN]]]></Expression>
+                    </Expressions>
+                    <Compare expression="pbNone">
+                        <PartText x="0" y="29" width="64" height="24">
+                            <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="18" weight="BOLD" color="#ff6b7280">--</Font></Text>
+                        </PartText>
+                    </Compare>
+                    <Default>
+                        <PartText x="0" y="29" width="64" height="24">
                     <Text align="CENTER">
-                        <Font family="SYNC_TO_DEVICE" size="20" weight="BOLD" color="#ffffffff">
-                            <Template>%d<Parameter expression="([COMPLICATION.RANGED_VALUE_VALUE] - [COMPLICATION.RANGED_VALUE_MIN]) / ([COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN]) * 100" /></Template>
+                        <Font family="SYNC_TO_DEVICE" size="18" weight="BOLD" color="#ffffffff">
+                            <Template>%d<Parameter expression="([COMPLICATION.RANGED_VALUE_VALUE] - [COMPLICATION.RANGED_VALUE_MIN]) * 100 / ([COMPLICATION.RANGED_VALUE_MAX] - [COMPLICATION.RANGED_VALUE_MIN])" /></Template>
                         </Font>
                         <Font family="SYNC_TO_DEVICE" size="12" weight="BOLD" color="#ffffffff">%</Font>
                     </Text>
                 </PartText>
+                    </Default>
+                </Condition>
             </Complication>
             <Complication type="SHORT_TEXT">
-                <PartImage x="25" y="11" width="21" height="21"><Image resource="@drawable/ic_phone" /></PartImage>
-                <PartText x="0" y="33" width="70" height="26">
+                <PartImage x="21" y="8" width="22" height="22"><Image resource="@drawable/ic_phone" /></PartImage>
+                <PartText x="0" y="29" width="64" height="24">
                     <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="17" weight="BOLD" color="#ffffffff">
                         <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
                     </Font></Text>

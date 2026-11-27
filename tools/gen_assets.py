@@ -79,14 +79,8 @@ def gen_bg():
         d.line([c + r1 * math.cos(a), c + r1 * math.sin(a),
                 c + r2 * math.cos(a), c + r2 * math.sin(a)],
                fill=col, width=(3 if major else 2) * S)
-    d.line([60 * S, 360 * S, 390 * S, 360 * S], fill=(255, 255, 255, 150), width=1 * S)
-    SEP = (255, 255, 255, 150)
-    d.line([225 * S, 42 * S, 225 * S, 112 * S], fill=(255, 255, 255, 150), width=1 * S)  # weather | sleep
+    SEP = (255, 255, 255, 90)
     d.line([45 * S, 269 * S, 405 * S, 269 * S], fill=SEP, width=1 * S)     # under day strip
-    for x in (108, 186, 264, 342):                                         # forecast columns
-        d.line([x * S, 292 * S, x * S, 356 * S], fill=SEP, width=1 * S)
-    for x in (193, 257):                                                   # bottom row
-        d.line([x * S, 380 * S, x * S, 428 * S], fill=SEP, width=1 * S)
     save(img, "bg.png", 450, 450)
 
 
